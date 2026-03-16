@@ -1,0 +1,18 @@
+//Blinking LED
+
+void setup(){
+
+pinMode(13,OUTPUT);
+serial.begin(9600);
+serial.println("Program starts");
+
+}
+void loop(){
+digitalWrite(13,HIGH);
+serial.println("LED is ON");
+delay(1000);
+
+digitalWrite(13,LOW);
+serial.println("LED is OFF");
+delay(1000);
+}
